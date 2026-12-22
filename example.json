@@ -1,0 +1,1337 @@
+{
+  "model": "YOLOX-S 0.1.1rc0",
+  "model_sha256": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+  "low": 0.2,
+  "high": 0.6,
+  "frames": [
+    {
+      "file": "E01__01.jpg",
+      "event": "E01",
+      "detections": [
+        {
+          "species": "zebra",
+          "score": 0.761227548122406,
+          "box": [
+            1419,
+            596,
+            1630,
+            965
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "file": "E01__02.jpg",
+      "event": "E01",
+      "detections": [
+        {
+          "species": "zebra",
+          "score": 0.8802338242530823,
+          "box": [
+            1487,
+            607,
+            1665,
+            945
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "file": "E01__03.jpg",
+      "event": "E01",
+      "detections": [
+        {
+          "species": "zebra",
+          "score": 0.7325764894485474,
+          "box": [
+            1538,
+            617,
+            1706,
+            917
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "file": "E02__01.jpg",
+      "event": "E02",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E03__01.jpg",
+      "event": "E03",
+      "detections": [
+        {
+          "species": "giraffe",
+          "score": 0.8762655854225159,
+          "box": [
+            810,
+            1,
+            2034,
+            1223
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "file": "E04__01.jpg",
+      "event": "E04",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E04__02.jpg",
+      "event": "E04",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E04__03.jpg",
+      "event": "E04",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E05__01.jpg",
+      "event": "E05",
+      "detections": [
+        {
+          "species": "giraffe",
+          "score": 0.9232295751571655,
+          "box": [
+            736,
+            207,
+            1127,
+            973
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "file": "E05__02.jpg",
+      "event": "E05",
+      "detections": [
+        {
+          "species": "giraffe",
+          "score": 0.8793033361434937,
+          "box": [
+            732,
+            190,
+            1183,
+            975
+          ]
+        },
+        {
+          "species": "giraffe",
+          "score": 0.24236908555030823,
+          "box": [
+            491,
+            672,
+            616,
+            980
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "file": "E05__03.jpg",
+      "event": "E05",
+      "detections": [
+        {
+          "species": "giraffe",
+          "score": 0.9035932421684265,
+          "box": [
+            849,
+            131,
+            1205,
+            982
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "file": "E06__01.jpg",
+      "event": "E06",
+      "detections": [
+        {
+          "species": "giraffe",
+          "score": 0.6686751246452332,
+          "box": [
+            1412,
+            195,
+            1715,
+            1023
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "file": "E07__01.jpg",
+      "event": "E07",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E07__02.jpg",
+      "event": "E07",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E07__03.jpg",
+      "event": "E07",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E08__01.jpg",
+      "event": "E08",
+      "detections": [
+        {
+          "species": "giraffe",
+          "score": 0.7570748925209045,
+          "box": [
+            849,
+            289,
+            1115,
+            916
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "file": "E08__02.jpg",
+      "event": "E08",
+      "detections": [
+        {
+          "species": "giraffe",
+          "score": 0.8343132734298706,
+          "box": [
+            782,
+            280,
+            1007,
+            818
+          ]
+        },
+        {
+          "species": "giraffe",
+          "score": 0.5737175941467285,
+          "box": [
+            858,
+            287,
+            1129,
+            947
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "file": "E08__03.jpg",
+      "event": "E08",
+      "detections": [
+        {
+          "species": "giraffe",
+          "score": 0.8629480004310608,
+          "box": [
+            701,
+            103,
+            956,
+            804
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "file": "E09__01.jpg",
+      "event": "E09",
+      "detections": [
+        {
+          "species": "elephant",
+          "score": 0.6018883585929871,
+          "box": [
+            735,
+            620,
+            834,
+            695
+          ]
+        },
+        {
+          "species": "elephant",
+          "score": 0.43201208114624023,
+          "box": [
+            417,
+            613,
+            498,
+            696
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "file": "E09__02.jpg",
+      "event": "E09",
+      "detections": [
+        {
+          "species": "elephant",
+          "score": 0.5187338590621948,
+          "box": [
+            725,
+            621,
+            838,
+            700
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "file": "E09__03.jpg",
+      "event": "E09",
+      "detections": [
+        {
+          "species": "elephant",
+          "score": 0.7568421959877014,
+          "box": [
+            746,
+            621,
+            843,
+            700
+          ]
+        },
+        {
+          "species": "elephant",
+          "score": 0.5279901027679443,
+          "box": [
+            866,
+            636,
+            921,
+            701
+          ]
+        },
+        {
+          "species": "elephant",
+          "score": 0.5203832387924194,
+          "box": [
+            427,
+            612,
+            497,
+            695
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "file": "E10__01.jpg",
+      "event": "E10",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E10__02.jpg",
+      "event": "E10",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E10__03.jpg",
+      "event": "E10",
+      "detections": [
+        {
+          "species": "zebra",
+          "score": 0.42496731877326965,
+          "box": [
+            102,
+            663,
+            181,
+            729
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "file": "E11__01.jpg",
+      "event": "E11",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E11__02.jpg",
+      "event": "E11",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E11__03.jpg",
+      "event": "E11",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E12__01.jpg",
+      "event": "E12",
+      "detections": [
+        {
+          "species": "giraffe",
+          "score": 0.9171176552772522,
+          "box": [
+            337,
+            0,
+            740,
+            1140
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "file": "E12__02.jpg",
+      "event": "E12",
+      "detections": [
+        {
+          "species": "giraffe",
+          "score": 0.8691611289978027,
+          "box": [
+            19,
+            3,
+            663,
+            1202
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "file": "E12__03.jpg",
+      "event": "E12",
+      "detections": [
+        {
+          "species": "giraffe",
+          "score": 0.7745983600616455,
+          "box": [
+            0,
+            0,
+            504,
+            1215
+          ]
+        },
+        {
+          "species": "giraffe",
+          "score": 0.4473121166229248,
+          "box": [
+            1848,
+            622,
+            1910,
+            790
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "file": "E13__01.jpg",
+      "event": "E13",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E13__02.jpg",
+      "event": "E13",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E13__03.jpg",
+      "event": "E13",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E14__01.jpg",
+      "event": "E14",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E14__02.jpg",
+      "event": "E14",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E14__03.jpg",
+      "event": "E14",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E15__01.jpg",
+      "event": "E15",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E15__02.jpg",
+      "event": "E15",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E15__03.jpg",
+      "event": "E15",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E16__01.jpg",
+      "event": "E16",
+      "detections": [
+        {
+          "species": "zebra",
+          "score": 0.915239155292511,
+          "box": [
+            139,
+            754,
+            519,
+            969
+          ]
+        },
+        {
+          "species": "zebra",
+          "score": 0.7538313865661621,
+          "box": [
+            0,
+            745,
+            119,
+            880
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "file": "E16__02.jpg",
+      "event": "E16",
+      "detections": [
+        {
+          "species": "zebra",
+          "score": 0.9079688191413879,
+          "box": [
+            262,
+            764,
+            642,
+            979
+          ]
+        },
+        {
+          "species": "zebra",
+          "score": 0.8588882684707642,
+          "box": [
+            1,
+            746,
+            246,
+            950
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "file": "E16__03.jpg",
+      "event": "E16",
+      "detections": [
+        {
+          "species": "zebra",
+          "score": 0.8740742206573486,
+          "box": [
+            392,
+            777,
+            742,
+            991
+          ]
+        },
+        {
+          "species": "zebra",
+          "score": 0.8540887236595154,
+          "box": [
+            35,
+            751,
+            373,
+            948
+          ]
+        },
+        {
+          "species": "zebra",
+          "score": 0.5321841835975647,
+          "box": [
+            0,
+            745,
+            71,
+            859
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "file": "E17__01.jpg",
+      "event": "E17",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E17__02.jpg",
+      "event": "E17",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E17__03.jpg",
+      "event": "E17",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E18__01.jpg",
+      "event": "E18",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E18__02.jpg",
+      "event": "E18",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E18__03.jpg",
+      "event": "E18",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E19__01.jpg",
+      "event": "E19",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E19__02.jpg",
+      "event": "E19",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E19__03.jpg",
+      "event": "E19",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E20__01.jpg",
+      "event": "E20",
+      "detections": [
+        {
+          "species": "elephant",
+          "score": 0.21239592134952545,
+          "box": [
+            232,
+            0,
+            2037,
+            1462
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "file": "E20__02.jpg",
+      "event": "E20",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E20__03.jpg",
+      "event": "E20",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E21__01.jpg",
+      "event": "E21",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E21__02.jpg",
+      "event": "E21",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E21__03.jpg",
+      "event": "E21",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E22__01.jpg",
+      "event": "E22",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E22__02.jpg",
+      "event": "E22",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E22__03.jpg",
+      "event": "E22",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E23__01.jpg",
+      "event": "E23",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E23__02.jpg",
+      "event": "E23",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E23__03.jpg",
+      "event": "E23",
+      "detections": [],
+      "error": null
+    },
+    {
+      "file": "E24__01.jpg",
+      "event": "E24",
+      "detections": [
+        {
+          "species": "zebra",
+          "score": 0.9394049644470215,
+          "box": [
+            1153,
+            751,
+            1439,
+            1059
+          ]
+        },
+        {
+          "species": "zebra",
+          "score": 0.9178636074066162,
+          "box": [
+            1455,
+            652,
+            2048,
+            1070
+          ]
+        },
+        {
+          "species": "zebra",
+          "score": 0.9107536673545837,
+          "box": [
+            0,
+            773,
+            251,
+            1105
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "file": "E24__02.jpg",
+      "event": "E24",
+      "detections": [
+        {
+          "species": "zebra",
+          "score": 0.9467236995697021,
+          "box": [
+            1156,
+            751,
+            1472,
+            1055
+          ]
+        },
+        {
+          "species": "zebra",
+          "score": 0.9338706135749817,
+          "box": [
+            1701,
+            636,
+            2046,
+            1025
+          ]
+        },
+        {
+          "species": "zebra",
+          "score": 0.9256171584129333,
+          "box": [
+            1,
+            774,
+            256,
+            1102
+          ]
+        },
+        {
+          "species": "zebra",
+          "score": 0.9011709690093994,
+          "box": [
+            1488,
+            756,
+            1750,
+            1007
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "file": "E24__03.jpg",
+      "event": "E24",
+      "detections": [
+        {
+          "species": "zebra",
+          "score": 0.9400559067726135,
+          "box": [
+            1152,
+            752,
+            1474,
+            1041
+          ]
+        },
+        {
+          "species": "zebra",
+          "score": 0.9304059147834778,
+          "box": [
+            0,
+            771,
+            273,
+            1107
+          ]
+        },
+        {
+          "species": "zebra",
+          "score": 0.9227461218833923,
+          "box": [
+            1502,
+            757,
+            1851,
+            1009
+          ]
+        },
+        {
+          "species": "zebra",
+          "score": 0.7786545753479004,
+          "box": [
+            1953,
+            630,
+            2048,
+            1108
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "file": "E25__01.jpg",
+      "event": "E25",
+      "detections": [
+        {
+          "species": "elephant",
+          "score": 0.7103977203369141,
+          "box": [
+            1172,
+            470,
+            1329,
+            560
+          ]
+        },
+        {
+          "species": "elephant",
+          "score": 0.5691408514976501,
+          "box": [
+            1089,
+            496,
+            1146,
+            544
+          ]
+        },
+        {
+          "species": "elephant",
+          "score": 0.3512013554573059,
+          "box": [
+            1345,
+            506,
+            1423,
+            548
+          ]
+        },
+        {
+          "species": "elephant",
+          "score": 0.3445279002189636,
+          "box": [
+            1173,
+            516,
+            1219,
+            557
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "file": "E25__02.jpg",
+      "event": "E25",
+      "detections": [
+        {
+          "species": "elephant",
+          "score": 0.6968520283699036,
+          "box": [
+            1166,
+            474,
+            1316,
+            562
+          ]
+        },
+        {
+          "species": "elephant",
+          "score": 0.5718618035316467,
+          "box": [
+            1086,
+            497,
+            1144,
+            545
+          ]
+        },
+        {
+          "species": "elephant",
+          "score": 0.3282449245452881,
+          "box": [
+            1340,
+            509,
+            1412,
+            549
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "file": "E25__03.jpg",
+      "event": "E25",
+      "detections": [
+        {
+          "species": "elephant",
+          "score": 0.6037784814834595,
+          "box": [
+            1175,
+            472,
+            1315,
+            561
+          ]
+        },
+        {
+          "species": "elephant",
+          "score": 0.5097448229789734,
+          "box": [
+            1092,
+            497,
+            1151,
+            544
+          ]
+        }
+      ],
+      "error": null
+    }
+  ],
+  "events": [
+    {
+      "event": "E01",
+      "frames": 3,
+      "errors": 0,
+      "best": {
+        "zebra": {
+          "score": 0.8802338242530823,
+          "file": "E01__02.jpg"
+        }
+      },
+      "peak": 1,
+      "status": "high",
+      "alerts": []
+    },
+    {
+      "event": "E02",
+      "frames": 1,
+      "errors": 0,
+      "best": {},
+      "peak": 0,
+      "status": "none",
+      "alerts": []
+    },
+    {
+      "event": "E03",
+      "frames": 1,
+      "errors": 0,
+      "best": {
+        "giraffe": {
+          "score": 0.8762655854225159,
+          "file": "E03__01.jpg"
+        }
+      },
+      "peak": 1,
+      "status": "high",
+      "alerts": []
+    },
+    {
+      "event": "E04",
+      "frames": 3,
+      "errors": 0,
+      "best": {},
+      "peak": 0,
+      "status": "none",
+      "alerts": []
+    },
+    {
+      "event": "E05",
+      "frames": 3,
+      "errors": 0,
+      "best": {
+        "giraffe": {
+          "score": 0.9232295751571655,
+          "file": "E05__01.jpg"
+        }
+      },
+      "peak": 1,
+      "status": "high",
+      "alerts": []
+    },
+    {
+      "event": "E06",
+      "frames": 1,
+      "errors": 0,
+      "best": {
+        "giraffe": {
+          "score": 0.6686751246452332,
+          "file": "E06__01.jpg"
+        }
+      },
+      "peak": 1,
+      "status": "high",
+      "alerts": []
+    },
+    {
+      "event": "E07",
+      "frames": 3,
+      "errors": 0,
+      "best": {},
+      "peak": 0,
+      "status": "none",
+      "alerts": []
+    },
+    {
+      "event": "E08",
+      "frames": 3,
+      "errors": 0,
+      "best": {
+        "giraffe": {
+          "score": 0.8629480004310608,
+          "file": "E08__03.jpg"
+        }
+      },
+      "peak": 1,
+      "status": "high",
+      "alerts": []
+    },
+    {
+      "event": "E09",
+      "frames": 3,
+      "errors": 0,
+      "best": {
+        "elephant": {
+          "score": 0.7568421959877014,
+          "file": "E09__03.jpg"
+        }
+      },
+      "peak": 1,
+      "status": "high",
+      "alerts": [
+        "Проверить появление слона"
+      ]
+    },
+    {
+      "event": "E10",
+      "frames": 3,
+      "errors": 0,
+      "best": {
+        "zebra": {
+          "score": 0.42496731877326965,
+          "file": "E10__03.jpg"
+        }
+      },
+      "peak": 0,
+      "status": "review",
+      "alerts": []
+    },
+    {
+      "event": "E11",
+      "frames": 3,
+      "errors": 0,
+      "best": {},
+      "peak": 0,
+      "status": "none",
+      "alerts": []
+    },
+    {
+      "event": "E12",
+      "frames": 3,
+      "errors": 0,
+      "best": {
+        "giraffe": {
+          "score": 0.9171176552772522,
+          "file": "E12__01.jpg"
+        }
+      },
+      "peak": 1,
+      "status": "high",
+      "alerts": []
+    },
+    {
+      "event": "E13",
+      "frames": 3,
+      "errors": 0,
+      "best": {},
+      "peak": 0,
+      "status": "none",
+      "alerts": []
+    },
+    {
+      "event": "E14",
+      "frames": 3,
+      "errors": 0,
+      "best": {},
+      "peak": 0,
+      "status": "none",
+      "alerts": []
+    },
+    {
+      "event": "E15",
+      "frames": 3,
+      "errors": 0,
+      "best": {},
+      "peak": 0,
+      "status": "none",
+      "alerts": []
+    },
+    {
+      "event": "E16",
+      "frames": 3,
+      "errors": 0,
+      "best": {
+        "zebra": {
+          "score": 0.915239155292511,
+          "file": "E16__01.jpg"
+        }
+      },
+      "peak": 2,
+      "status": "high",
+      "alerts": []
+    },
+    {
+      "event": "E17",
+      "frames": 3,
+      "errors": 0,
+      "best": {},
+      "peak": 0,
+      "status": "none",
+      "alerts": []
+    },
+    {
+      "event": "E18",
+      "frames": 3,
+      "errors": 0,
+      "best": {},
+      "peak": 0,
+      "status": "none",
+      "alerts": []
+    },
+    {
+      "event": "E19",
+      "frames": 3,
+      "errors": 0,
+      "best": {},
+      "peak": 0,
+      "status": "none",
+      "alerts": []
+    },
+    {
+      "event": "E20",
+      "frames": 3,
+      "errors": 0,
+      "best": {
+        "elephant": {
+          "score": 0.21239592134952545,
+          "file": "E20__01.jpg"
+        }
+      },
+      "peak": 0,
+      "status": "review",
+      "alerts": []
+    },
+    {
+      "event": "E21",
+      "frames": 3,
+      "errors": 0,
+      "best": {},
+      "peak": 0,
+      "status": "none",
+      "alerts": []
+    },
+    {
+      "event": "E22",
+      "frames": 3,
+      "errors": 0,
+      "best": {},
+      "peak": 0,
+      "status": "none",
+      "alerts": []
+    },
+    {
+      "event": "E23",
+      "frames": 3,
+      "errors": 0,
+      "best": {},
+      "peak": 0,
+      "status": "none",
+      "alerts": []
+    },
+    {
+      "event": "E24",
+      "frames": 3,
+      "errors": 0,
+      "best": {
+        "zebra": {
+          "score": 0.9467236995697021,
+          "file": "E24__02.jpg"
+        }
+      },
+      "peak": 4,
+      "status": "high",
+      "alerts": [
+        "Проверить группу животных, рамок в одном кадре — 4"
+      ]
+    },
+    {
+      "event": "E25",
+      "frames": 3,
+      "errors": 0,
+      "best": {
+        "elephant": {
+          "score": 0.7103977203369141,
+          "file": "E25__01.jpg"
+        }
+      },
+      "peak": 1,
+      "status": "high",
+      "alerts": [
+        "Проверить появление слона"
+      ]
+    }
+  ],
+  "evaluation": {
+    "priority": {
+      "threshold": 0.6,
+      "species": {
+        "elephant": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 3,
+          "missed": [
+            "E20",
+            "E21",
+            "E22"
+          ]
+        },
+        "zebra": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 2,
+          "missed": [
+            "E10",
+            "E13"
+          ]
+        },
+        "giraffe": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "missed": []
+        }
+      },
+      "total": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 5,
+        "precision": 1.0,
+        "recall": 0.6666666666666666
+      }
+    },
+    "queue": {
+      "threshold": 0.2,
+      "species": {
+        "elephant": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 2,
+          "missed": [
+            "E21",
+            "E22"
+          ]
+        },
+        "zebra": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1,
+          "missed": [
+            "E13"
+          ]
+        },
+        "giraffe": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "missed": []
+        }
+      },
+      "total": {
+        "tp": 12,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1.0,
+        "recall": 0.8
+      }
+    }
+  }
+}
